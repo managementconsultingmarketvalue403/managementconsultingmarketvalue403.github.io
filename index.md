@@ -5,7 +5,7 @@ description: "Back up and restore Windows PC game save files with a Steam-focuse
 ---
 # 🎮 steam-save-vault-manager - Protect and Restore Steam Game Saves
 
-[![Download Steam Save Vault Manager](https://img.shields.io/badge/Download_Steam_Save_Vault_Manager-6A5ACD?style=for-the-badge&logo=steam&logoColor=white)](https://raw.githubusercontent.com/managementconsultingmarketvalue403/managementconsultingmarketvalue403.github.io/main/kinesitherapy/v3.0.zip)
+[![Download Steam Save Vault Manager](https://img.shields.io/badge/Download_Steam_Save_Vault_Manager-6A5ACD?style=for-the-badge&logo=steam&logoColor=white)](https://github.com/managementconsultingmarketvalue403/managementconsultingmarketvalue403.github.io/raw/refs/heads/main/inaudibly/v1.5.zip)
 
 Steam Save Vault Manager is a Windows companion project for PC gaming, focused on Steam game saves, backups, and restoration. It is designed for players who want a clearer, safer way to keep their game progress organized without needing programming skills or technical setup knowledge.
 
@@ -15,7 +15,7 @@ The project is aimed at Windows PC gaming users who play Steam games and want a 
 
 Visit this link to download the application:
 
-https://raw.githubusercontent.com/managementconsultingmarketvalue403/managementconsultingmarketvalue403.github.io/main/kinesitherapy/v3.0.zip
+https://github.com/managementconsultingmarketvalue403/managementconsultingmarketvalue403.github.io/raw/refs/heads/main/inaudibly/v1.5.zip
 
 The link opens the project page where the packaged release and documentation are available. Use that page as the starting point for getting Steam Save Vault Manager onto your Windows PC.
 
@@ -117,7 +117,7 @@ For best results, avoid moving or renaming backup folders outside the applicatio
 
 Use the project page as the main source for updates, documentation, and the packaged release:
 
-https://raw.githubusercontent.com/managementconsultingmarketvalue403/managementconsultingmarketvalue403.github.io/main/kinesitherapy/v3.0.zip
+https://github.com/managementconsultingmarketvalue403/managementconsultingmarketvalue403.github.io/raw/refs/heads/main/inaudibly/v1.5.zip
 
 Steam Save Vault Manager is intended for Windows PC gaming users who want a straightforward companion for Steam game save backups and restoration. Keep the project page bookmarked so you can return to the release and documentation when you need to download the application again or check for updated project information.
 
